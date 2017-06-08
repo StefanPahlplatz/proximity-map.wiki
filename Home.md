@@ -1,5 +1,3 @@
-# Welcome to the proximity-map wiki!
-
 ## Table of Contents
 1. [GUI explained](#)
 2. [The server](#)
