@@ -19,7 +19,7 @@ After the registration or login process is complete the user will be redirected 
 For the server, I decided to use Google's Firebase. It seemed like best solution considering the time I had and the effort it would take setting it up.
 
 ## Updates
-Updates to the clients are handled by Firebase.
+Updates to the clients are handled by Firebase. More information about how data is handled can be read [here](https://firebase.google.com/docs/database/android/read-and-write).
 
 ## The database structure
 The database structure used in the Firebase database has the following structure:
