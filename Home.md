@@ -1,14 +1,14 @@
 ## Table of Contents
 1. [GUI explained](#gui-explained)
 2. [The server](#the-server)
-3. [Updates](#)
-4. [The database structure](#)
-5. [Notifications](#)
-6. [Tests](#)
-7. [Deployment](#)
-8. [Firebase UI](#)
-9. [Map icons](#)
-10. [Grade](#)
+3. [Updates](#updates)
+4. [The database structure](#the-database-structure)
+5. [Notifications](#notifications)
+6. [Tests](#tests)
+7. [Deployment](#deployment)
+8. [Firebase UI](#firebase-ui)
+9. [Map icons](#map-icons)
+10. [Grade](#grade)
 
 ## GUI explained
 When you start the application you will be prompted with the registration/login screen (5), the registration process for the email sign-up can be found in the screenshots (6 and 7). Whichever registration method the user chooses, he will then be presented with the profile picture screen, where he can upload his own picture (8 and 10).
@@ -17,3 +17,35 @@ After the registration or login process is complete the user will be redirected 
 
 ## The server
 For the server, I decided to use Google's Firebase. It seemed like best solution considering the time I had and the effort it would take setting it up.
+
+## Updates
+Updates to the clients are handled by Firebase.
+
+## The database structure
+The database structure used in the Firebase database has the following structure:
+```
+{
+  "locations" : {
+    "uid" : {
+      "lat" : double,
+      "lng" : double,
+      "name" : "string"
+    }
+  },
+  "users" : {
+    "uid" : {
+      "dob" : "string",
+      "gender" : "string",
+      "name" : "string",
+      "picture" : "string",
+      "profession" : "string",
+      "student" : boolean
+    }
+  }
+}
+```
+The `locations` section in the database stores the longitude, latitude and name of every user, stored under said user's uid.
+
+The `users` section in the database adds extra information to every user instance in the Firebase database, since the default Firebase user does not offer the ability to add extra fields.
+
+The database is designed to have to make the least amount of joins as possible. I did not take the scaling of the database into account since this project will no longer be maintained after this semester. 
