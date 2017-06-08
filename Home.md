@@ -51,12 +51,13 @@ The `users` section in the database adds extra information to every user instanc
 The database is designed to have to make the least amount of joins as possible. I did not take the scaling of the database into account since this project will no longer be maintained after this semester.
 
 ## Notifications
+Notifications are sent by the service that runs in the background. This service can be enabled and disabled in the settings (13). If the option to run the service and to send notifications are enabled, a notification will be sent when another user enters the proximity of the user (11).
 
 ## Tests
 
 ## Deployment
 
-## Firebase-ui
+## Firebase UI
 
 ## Map icons
 
