@@ -48,4 +48,16 @@ The `locations` section in the database stores the longitude, latitude and name 
 
 The `users` section in the database adds extra information to every user instance in the Firebase database, since the default Firebase user does not offer the ability to add extra fields.
 
-The database is designed to have to make the least amount of joins as possible. I did not take the scaling of the database into account since this project will no longer be maintained after this semester. 
+The database is designed to have to make the least amount of joins as possible. I did not take the scaling of the database into account since this project will no longer be maintained after this semester.
+
+## Notifications
+
+## Tests
+
+## Deployment
+
+## Firebase-ui
+
+## Map icons
+
+## Grade
