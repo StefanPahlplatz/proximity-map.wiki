@@ -68,4 +68,4 @@ Even though the project in it's current state checks all requirements (and more)
 
 Considering the fact that I worked alone, finished all requirements in the first week and that I believe I have a deep understanding of the Android framework (relative to the average level of other students), it is my belief that this should also be considered when deciding on the grade for this project. 
 
-I believe that the purpose of the project and Android 2 as a course is not the project itself, but learning how to make Android apps and in this, I have, in my opinion, done very well.
+I believe that the purpose of the project and Android 2 as a course, is not the end result of the project, but learning how to make Android apps and in this, I have in my opinion, done very well.
