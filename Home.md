@@ -23,7 +23,7 @@ Updates to the clients are handled by Firebase. More information about how data 
 
 ## The database structure
 The database structure used in the Firebase database has the following structure:
-```
+```json
 {
   "locations" : {
     "uid" : {
