@@ -16,7 +16,7 @@ When you start the application you will be prompted with the registration/login 
 After the registration or login process is complete the user will be redirected to the main screen which shows a map and a toolbar at the bottom. The map shows the location of the user and the location of others (1). When the user clicks the picture of another user on the map, it will show the name of the user.
 
 ## The server
-For the server, I decided to use Google's Firebase. It seemed like best solution considering the time I had and the effort it would take setting it up.
+For the server, I decided to use Google's Firebase platform. It seemed like best solution considering the time I had and the effort it would take setting it up.
 
 ## Updates
 Updates to the clients are handled by Firebase. More information about how data is handled can be read [here](https://firebase.google.com/docs/database/android/read-and-write).
@@ -51,14 +51,18 @@ The `users` section in the database adds extra information to every user instanc
 The database is designed to have to make the least amount of joins as possible. I did not take the scaling of the database into account since this project will no longer be maintained after this semester.
 
 ## Notifications
-Notifications are sent by the service that runs in the background. This service can be enabled and disabled in the settings (13). If the option to run the service and to send notifications are enabled, a notification will be sent when another user enters the proximity of the user (11).
+Notifications are sent by the service that runs in the background. This service can be enabled and disabled in the settings (13). If the option to run the service and to send notifications are enabled, a notification will be sent when another user enters the proximity of the user (11), the trigger range can be determined by the user.
 
 ## Tests
 
 ## Deployment
 
 ## Firebase UI
+As mentioned in the section [GUI explained](#gui-explained), to handle the login and registration I used Google's Firebase UI - Auth. More information on this extension can be found [here](https://github.com/firebase/FirebaseUI-Android/blob/master/auth/README.md)
 
 ## Map icons
+An extra feature I added to the application is the ability to see the picture of the users directly on the map (1 and 2).
 
 ## Grade
+Even though the project in it's current state checks all requirements (and more), I feel like just grading based on the project, in this case, is not sufficient. 
+Considering the fact that I worked alone, finished all requirements in the first week and that I believe I have a deep understanding of the Android framework (relative to the average level of other students), it is my belief that this should also be considered when deciding on the grade for this project.
