@@ -26,10 +26,10 @@ The database structure used in the Firebase database has the following structure
 ```json
 {
   "locations" : {
-    "uid" : {
-      "lat" : double,
-      "lng" : double,
-      "name" : "string"
+    "XFB0zcVGf6PiXBZuATZ3RtSNN1A3" : {
+      "lat" : 40.712784,
+      "lng" : -74.005941,
+      "name" : "Name"
     }
   },
   "users" : {
@@ -39,7 +39,7 @@ The database structure used in the Firebase database has the following structure
       "name" : "string",
       "picture" : "string",
       "profession" : "string",
-      "student" : boolean
+      "student" : true
     }
   }
 }
