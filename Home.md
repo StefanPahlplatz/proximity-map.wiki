@@ -15,6 +15,8 @@ When you start the application you will be prompted with the registration/login 
  
 After the registration or login process is complete the user will be redirected to the main screen which shows a map and a toolbar at the bottom. The map shows the location of the user and the location of others (1). When the user clicks the picture of another user on the map, it will show the name of the user.
 
+At the bottom of the screen, the user can find the options to go to the settings (12) or the user details (16).
+
 ## The server
 For the server, I decided to use Google's Firebase platform. It seemed like best solution considering the time I had and the effort it would take setting it up.
 
@@ -57,6 +59,7 @@ Notifications are sent by the service that runs in the background. This service 
 
 ## Deployment
 
+
 ## Firebase UI
 As mentioned in the section [GUI explained](#gui-explained), to handle the login and registration I used Google's Firebase UI - Auth. More information on this extension can be found [here](https://github.com/firebase/FirebaseUI-Android/blob/master/auth/README.md)
 
@@ -66,6 +69,6 @@ An extra feature I added to the application is the ability to see the picture of
 ## Grade
 Even though the project in it's current state checks all requirements (and more), I feel like just grading based on the project, in this case, is not sufficient.
 
-Considering the fact that I worked alone, finished all requirements in the first week and that I believe I have a deep understanding of the Android framework (relative to the average level of other students), it is my belief that this should also be considered when deciding on the grade for this project. 
+Considering the fact that I worked alone, finished all requirements in the first week and that I believe I have a deep understanding of the Android framework (relative to the average level of other students), I think that this should also be considered when deciding on the grade for this project. 
 
 I believe that the purpose of the project and Android 2 as a course, is not the end result of the project, but learning how to make Android apps and in this, I have in my opinion, done very well.
