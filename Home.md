@@ -56,7 +56,7 @@ The database is designed to have to make the least amount of joins as possible. 
 Notifications are sent by the service that runs in the background. This service can be enabled and disabled in the settings (13). If the option to run the service and to send notifications are enabled, a notification will be sent when another user enters the proximity of the user (11), the trigger range can be determined by the user.
 
 ## Tests
-For testing I used JUnit, because I wanted to write some simple tests and JUnit works perfectly for this.
+For testing I used JUnit, because I wanted to write some simple tests and JUnit works perfectly for this. I tested the distance of the user to another user to test if the method worked correctly.
 
 ## Deployment
 I deployed the app on Google Play. The app will be available on this account https://play.google.com/store/apps/developer?id=RBSP+productions
