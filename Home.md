@@ -11,6 +11,8 @@
 10. [Grade](#grade)
 
 ## GUI explained
+All numbers are references to the screenshots from [here](https://github.com/StefanPahlplatz/proximity-map/tree/master/Images/screenshots).
+
 When you start the application you will be prompted with the registration/login screen (5), the registration process for the email sign-up can be found in the screenshots (6 and 7). Whichever registration method the user chooses, he will then be presented with the profile picture screen, where he can upload his own picture (8 and 10).
  
 After the registration or login process is complete the user will be redirected to the main screen which shows a map and a toolbar at the bottom. The map shows the location of the user and the location of others (1). When the user clicks the picture of another user on the map, it will show the name of the user.
