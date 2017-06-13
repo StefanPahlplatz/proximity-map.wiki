@@ -73,5 +73,3 @@ An extra feature I added to the application is the ability to see the picture of
 Even though the project in it's current state checks all requirements (and more), I feel like just grading based on the project, in this case, is not sufficient.
 
 Considering the fact that I worked alone, finished all requirements in the first week and that I believe I have a deep understanding of the Android framework (relative to the average level of other students), I think that this should also be considered when deciding on the grade for this project. 
-
-I believe that the purpose of the project and Android 2 as a course, is not the end result of the project, but learning how to make Android apps and in this, I have in my opinion, done very well.
